@@ -3,17 +3,13 @@
 Welcome to the DesktopXR documentation.
 
 DesktopXR is an OpenXR API layer that provides a desktop overlay in VR.
-This guide explains how to configure the overlay toggle key.
+DesktopXR is fully configured through a simple `.ini` file.
+
+This guide explains how to configure DesktopXR.
 
 ---
 
-## Changing the Toggle Key
-
-By default, the overlay toggle key is:
-
-F1
-
-You can change this by editing the DesktopXR configuration file.
+## Quick Start
 
 ### Step 1 — Open the config folder
 
@@ -39,29 +35,198 @@ desktopxr.ini
 
 with Notepad or any text editor.
 
-The file looks like this:
+After saving changes, restart your OpenXR application for them to take effect.
 
-[DesktopXR]
-toggle_key=F1
+If the file does not exist yet, DesktopXR will create it automatically on first launch.
 
 ---
 
-### Step 3 — Change the key
+## Example configuration
 
-Replace `F1` with your desired key.
+The file looks like this:
+
+```
+[DesktopXR]
+toggle_key=F1
+toggle_binding=F2
+binding_default=world
+start_visible=0
+quality=low
+resolution=
+size=80
+distance=3
+monitor=0
+```
+
+---
+
+## Settings Reference
+
+### toggle_key
+
+Key used to show or hide the desktop overlay.
+
+Default: F1
 
 Example:
 
+```
 toggle_key=F8
-
-Save the file.
+```
 
 ---
 
-### Step 4 — Restart your VR application
+### toggle_binding
 
-Close and reopen any running OpenXR applications
-for the change to take effect.
+Key used to switch the desktop binding mode while running.
+
+This swaps between world and head mode on the fly.
+
+Default: F2
+
+Example:
+
+```
+toggle_binding=F3
+```
+
+---
+
+### binding_default
+
+Sets the binding mode DesktopXR uses at startup.
+
+Valid values:
+
+world — desktop stays fixed in VR space  
+head — desktop follows the headset
+
+Default: world
+
+Example:
+
+```
+binding_default=head
+```
+
+---
+
+### start_visible
+
+Controls whether the overlay is visible when the OpenXR session begins.
+
+Values:
+
+0 = start hidden  
+1 = start visible
+
+Default: 0
+
+Example:
+
+```
+start_visible=1
+```
+
+---
+
+### quality
+
+Sets a preset render resolution for the DesktopXR overlay.
+
+Your Windows desktop is automatically scaled to match.
+
+Presets:
+
+low → 1920×1080  
+medium → 2560×1440  
+high → 3840×2160
+
+Default: low
+
+Example:
+
+```
+quality=high
+```
+
+If `resolution` is set, it overrides this setting.
+
+---
+
+### resolution
+
+Manually overrides the render resolution.
+
+If this value is present, DesktopXR renders at the exact resolution specified and ignores the `quality` preset.
+
+This is useful for ultrawide or custom aspect ratio displays.
+
+Format:
+
+```
+WIDTHxHEIGHT
+```
+
+Examples:
+
+```
+resolution=3440x1440
+resolution=5120x1440
+resolution=2560x1080
+```
+
+Leave blank to use the `quality` preset.
+
+---
+
+### size
+
+Controls overlay size as a percentage.
+
+Default: 80
+
+Example:
+
+```
+size=100
+```
+
+---
+
+### distance
+
+Distance of the overlay from the user.
+
+Units: meters
+
+Default: 3
+
+Example:
+
+```
+distance=2.5
+```
+
+---
+
+### monitor
+
+Selects which Windows monitor is captured.
+
+Values use zero-based indexing:
+
+0 = primary monitor  
+1 = second monitor  
+etc.
+
+Default: 0
+
+Example:
+
+```
+monitor=1
+```
 
 ---
 
@@ -83,7 +248,7 @@ Avoid keys already used by your VR software.
 
 ## Troubleshooting
 
-If the toggle key does not work:
+If a setting does not work:
 
 - Make sure the file is saved as `desktopxr.ini`
 - Confirm the file is inside `%appdata%\DesktopXR`

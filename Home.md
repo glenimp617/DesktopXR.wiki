@@ -230,6 +230,25 @@ monitor=1
 
 ---
 
+### frametime_log
+
+Logs GPU Frametime.
+
+Values use zero-based indexing:
+
+0 = logging disabled  
+1 = logging enabled
+
+Default: 0
+
+Example:
+
+```
+frametime_log=1
+```
+
+---
+
 ## Supported Keys
 
 DesktopXR supports standard keyboard keys:

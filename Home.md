@@ -274,6 +274,8 @@ If a setting does not work:
 - Restart your VR application
 - Reboot if necessary
 
+- Logging can be found inside `%temp%\DesktopXR`
+
 If problems continue, report an issue on GitHub.
 
 ---

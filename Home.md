@@ -56,6 +56,7 @@ resolution=
 size=80
 distance=3
 monitor=0
+frametime_log=0
 ```
 
 ---

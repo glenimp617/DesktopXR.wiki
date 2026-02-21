@@ -139,7 +139,7 @@ Your Windows desktop is automatically scaled to match.
 
 Presets:
 
-low → 1920×1080  
+low → 1920×1080  (recommended)
 medium → 2560×1440  
 high → 3840×2160
 

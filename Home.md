@@ -248,7 +248,7 @@ monitor=1
 
 ### transparency
 
-Sets the transparency of the desktop overlay.
+Sets the transparency of the desktop overlay as a percentage.
 
 Default: 0
 

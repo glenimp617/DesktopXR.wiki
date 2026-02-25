@@ -50,12 +50,14 @@ The file looks like this:
 toggle_key=F1
 toggle_binding=F2
 binding_default=world
+toggle_monitor=F10
 start_visible=0
 quality=low
 resolution=
 size=80
 distance=3
 monitor=0
+transparency=0
 frametime_log=0
 ```
 

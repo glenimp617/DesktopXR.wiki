@@ -244,6 +244,19 @@ Example:
 ```
 monitor=1
 ```
+---
+
+### transparency
+
+Sets the transparency of the desktop overlay.
+
+Default: 0
+
+Example:
+
+```
+transparency=50
+```
 
 ---
 

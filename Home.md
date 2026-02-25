@@ -114,6 +114,20 @@ binding_default=head
 
 ---
 
+### toggle_monitor
+
+Key used to switch to a different monitor while running.
+
+Default: F10
+
+Example:
+
+```
+toggle_monitor=F11
+```
+
+---
+
 ### start_visible
 
 Controls whether the overlay is visible when the OpenXR session begins.

@@ -31,9 +31,9 @@ DesktopXR-DataBridge.ini
 
 with Notepad or any text editor.
 
-After saving changes, restart your OpenXR application for them to take effect.
+After saving changes, restart the DataBridge application for them to take effect.
 
-If the file does not exist yet, DesktopXR will create it automatically on first launch.
+If the file does not exist yet, DataBridge will create it automatically on first launch.
 
 ---
 

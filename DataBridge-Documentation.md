@@ -12,3 +12,17 @@ This guide explains how to configure the DesktopXR DataBridge.
 ---
 
 ## Quick Start
+
+## Settings Reference
+
+### toggle_key
+
+Key used to show or hide the desktop overlay.
+
+Default: F1
+
+Example:
+
+```
+toggle_key=F8
+```

@@ -87,13 +87,17 @@ password=xxxxxxxxxxxxxxxx
 
 ### Obtain YouTube API Key
 
-Start OBS and select Websocket Server Settings from the Tools menu
+Visit https://console.cloud.google.com and login with your Google account
 
-Select Show Connect Info
+Select APIs and services > Library from the hamburger menu
 
-Copy Server Password
+Search for c and then click Enable
 
-Paste into DesktopXR-DataBridge.ini after password= within the OBS section
+Select Credentials > Create credentials > API key from the Manage YouTube Data API v3 page
+
+Enter a name for the API key (eg. DesktopXR-DataBridge)
+
+Select Create
 
 Example:
 

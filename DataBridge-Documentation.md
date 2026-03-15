@@ -13,6 +13,22 @@ This guide explains how to configure the DesktopXR DataBridge.
 
 ## Quick Start
 
+### Step 1 — Open the config folder
+
+Press:
+
+Win + R
+
+Then paste:
+
+%appdata%\DesktopXR
+
+Press Enter.
+
+This opens the DesktopXR configuration directory.
+
+---
+
 ## Settings Reference
 
 ### toggle_key

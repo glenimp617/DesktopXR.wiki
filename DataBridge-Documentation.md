@@ -119,7 +119,7 @@ You have 10,000 free YouTube Data API v3 credits per day.  Each API request for 
 
 The default API polling is every 10 seconds, meaning 2 credits used every 10 seconds giving you 13 hours 53 minutes 20 seconds per day.
 
-Reduce the API polling in the DesktopXR-DataBridge.ini as you see fit.
+If you wish to see viewer count and messages more quickly, reduce the API polling in the DesktopXR-DataBridge.ini as you see fit.
 
 Example:
 

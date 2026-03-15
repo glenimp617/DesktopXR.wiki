@@ -13,19 +13,13 @@ This guide explains how to configure the DesktopXR DataBridge.
 
 ## Quick Start
 
-### Step 1 — Open the config folder
+### Step 1 — Create the ini file
 
-Press:
+Launch DesktopXR-DataBridge.exe
 
-Win + R
+Exit from the windows taskbar
 
-Then paste:
-
-%appdata%\DesktopXR
-
-Press Enter.
-
-This opens the DesktopXR configuration directory.
+DesktopXR-DataBridge.ini will be created next to DesktopXR-DataBridge.exe
 
 ---
 
@@ -68,9 +62,6 @@ livechat=1
 ```
 
 ---
-
-## Settings Reference
-
 
 ## Settings Reference
 

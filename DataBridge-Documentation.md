@@ -123,7 +123,7 @@ Example:
 videourl=https://youtube.com/live/xxxxxxxxxx
 ```
 
-### Google Cloud Credits
+### Google Cloud credits
 
 You have 10,000 free YouTube Data API v3 credits per day.  Each API request for 'Live viewers' and 'Chat messages' costs 1 credit each.
 

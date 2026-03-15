@@ -63,7 +63,7 @@ livechat=1
 
 ---
 
-## Settings Reference
+## OBS Configuration
 
 ### toggle_key
 

@@ -106,3 +106,11 @@ Select Show Key next to your API
 Copy Password
 
 Paste into DesktopXR-DataBridge.ini after apikey= within the YT section
+
+Example:
+
+```
+apikey=xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+```
+
+---

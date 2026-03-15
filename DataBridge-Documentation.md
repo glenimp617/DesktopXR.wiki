@@ -63,16 +63,20 @@ livechat=1
 
 ---
 
-## OBS Configuration
+## OBS configuration
 
-### toggle_key
+### Obtain OBS websocket password
 
-Key used to show or hide the desktop overlay.
+Start OBS and select Websocket Server Settings from the tools menu
 
-Default: F1
+Select Show Connect Info
+
+Copy Server Password
+
+Paste into DesktopXR-DataBridge.ini after password= within the OBS section
 
 Example:
 
 ```
-toggle_key=F8
+password=xxxxxxxxxxxxxxxx
 ```

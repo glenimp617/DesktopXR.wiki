@@ -67,7 +67,27 @@ livechat=1
 
 ### Obtain OBS websocket password
 
-Start OBS and select Websocket Server Settings from the tools menu
+Start OBS and select Websocket Server Settings from the Tools menu
+
+Select Show Connect Info
+
+Copy Server Password
+
+Paste into DesktopXR-DataBridge.ini after password= within the OBS section
+
+Example:
+
+```
+password=xxxxxxxxxxxxxxxx
+```
+
+---
+
+## YouTube Live configuration
+
+### Obtain YouTube API Key
+
+Start OBS and select Websocket Server Settings from the Tools menu
 
 Select Show Connect Info
 

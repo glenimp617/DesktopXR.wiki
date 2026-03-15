@@ -85,7 +85,7 @@ password=xxxxxxxxxxxxxxxx
 
 ## YouTube Live configuration
 
-### Obtain YouTube API Key
+### Create YouTube API Key
 
 Visit https://console.cloud.google.com and login with your Google account
 
@@ -99,8 +99,10 @@ Enter a name for the API key (eg. DesktopXR-DataBridge)
 
 Select Create
 
-Example:
+### Configure YouTube API Key Password
 
-```
-password=xxxxxxxxxxxxxxxx
-```
+Select Show Key next to your API
+
+Copy Password
+
+Paste into DesktopXR-DataBridge.ini after apikey= within the YT section

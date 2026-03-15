@@ -59,6 +59,8 @@ distance=3
 monitor=0
 transparency=0
 frametime_log=0
+hud_enabled=1 < v1.5.0+
+toggle_hud=F7 < v1.5.0+
 ```
 
 ---
@@ -275,6 +277,34 @@ Example:
 
 ```
 frametime_log=1
+```
+
+---
+
+### hud_enabled
+
+Enables or disables the heads up display.
+
+Default: 1
+
+Example:
+
+```
+hud_enabled=0
+```
+
+---
+
+### toggle_hud
+
+Key used to show or hide the heads up display.
+
+Default: F7
+
+Example:
+
+```
+toggle_hud=F8
 ```
 
 ---

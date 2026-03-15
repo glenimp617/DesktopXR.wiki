@@ -91,7 +91,7 @@ Visit https://console.cloud.google.com and login with your Google account
 
 Select APIs and services > Library from the hamburger menu
 
-Search for c and then click Enable
+Search for YouTube Data API v3 and then click Enable
 
 Select Credentials > Create credentials > API key from the Manage YouTube Data API v3 page
 

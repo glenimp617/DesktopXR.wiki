@@ -113,6 +113,16 @@ Example:
 apikey=xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
 ```
 
+### Live viewers and messages
+
+Once you have set up your youtube live stream, enter the URL in the DesktopXR-DataBridge.ini.
+
+Example:
+
+```
+videourl=https://youtube.com/live/xxxxxxxxxx
+```
+
 ### Google Cloud Credits
 
 You have 10,000 free YouTube Data API v3 credits per day.  Each API request for 'Live viewers' and 'Chat messages' costs 1 credit each.

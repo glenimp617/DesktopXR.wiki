@@ -7,4 +7,5 @@ Welcome to the wiki. Choose a section below:
 - [[2. Configurator Documentation]]
 - [[3. DataBridge Documentation]]
 - [[4. Companion App Documentation]]
-- [[5. Q&A]]
+- [[5. Foveated Rendering]]
+- [[6. Q&A]]

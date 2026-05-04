@@ -9,3 +9,4 @@ Welcome to the wiki. Choose a section below:
 - [[4. Companion App Documentation]]
 - [[5. Foveated Rendering]]
 - [[6. Q&A]]
+- [[7. Support]]

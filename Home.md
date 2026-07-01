@@ -10,3 +10,5 @@ Welcome to the wiki. Choose a section below:
 - [[5. Foveated Rendering]]
 - [[6. Q&A]]
 - [[7. Support]]
+- [[HOW TO]. Position overlays]]
+- [[HOW TO]. Add a simhub overlay]]

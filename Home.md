@@ -14,3 +14,4 @@ Welcome to the wiki. Choose a section below:
 ## Guides
 - [[Position overlays]]
 - [[Add a simhub overlay]]
+- [[Create a benchmark report]]

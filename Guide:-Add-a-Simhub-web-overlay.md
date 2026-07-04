@@ -6,7 +6,7 @@ This example goes through adding the LovelyDashUXL overlay available from https:
 
 1. Open the Simhub application.
 2. Select 'Dash Studio' from the left-side column.
-3. Find LovelyDashUXL and click the 'More' hambuger icon. Select 'Copy OBS Browser...' and then 'Edit Dashboard'.
+3. Find LovelyDashUXL and click the 'More' hambuger icon. Select `Copy OBS Browser...` and then `Edit Dashboard`.
 
 <a href="https://raw.githubusercontent.com/glenimp617/DesktopXR/main/images/guides-simhub1.png">
   <img src="https://raw.githubusercontent.com/glenimp617/DesktopXR/main/images/guides-simhub1.png" width="400">

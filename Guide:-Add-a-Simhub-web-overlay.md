@@ -2,7 +2,7 @@ This example goes through adding the LovelyDashUXL overlay available from https:
 
 ---
 
-## 1. Simhub - Find height and width
+## 1. Simhub - Find Height and Width
 
 1. Open the Simhub application.
 2. Select 'Dash Studio' from the left-side column.
@@ -11,5 +11,14 @@ This example goes through adding the LovelyDashUXL overlay available from https:
 <p align="center">
 <a href="https://raw.githubusercontent.com/glenimp617/DesktopXR/main/images/guides-simhub1.png">
  <img src="https://raw.githubusercontent.com/glenimp617/DesktopXR/main/images/guides-simhub1.png" width="800">
+</a>
+</p>
+
+4. Select `Dashboard` then `Dashboard Properties'.
+5. Make a note of the Height and Width.
+
+<p align="center">
+<a href="https://raw.githubusercontent.com/glenimp617/DesktopXR/main/images/guides-simhub2.png">
+ <img src="https://raw.githubusercontent.com/glenimp617/DesktopXR/main/images/guides-simhub2.png" width="800">
 </a>
 </p>

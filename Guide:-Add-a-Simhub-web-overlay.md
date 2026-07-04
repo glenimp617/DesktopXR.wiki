@@ -8,6 +8,8 @@ This example goes through adding the LovelyDashUXL overlay available from https:
 2. Select 'Dash Studio' from the left-side column.
 3. Find LovelyDashUXL and click the 'More' hambuger icon. Select `Copy OBS Browser...` and then `Edit Dashboard`.
 
+<p align="center">
 <a href="https://raw.githubusercontent.com/glenimp617/DesktopXR/main/images/guides-simhub1.png">
  <img src="https://raw.githubusercontent.com/glenimp617/DesktopXR/main/images/guides-simhub1.png" width="400">
 </a>
+</p>

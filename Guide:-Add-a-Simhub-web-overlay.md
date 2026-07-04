@@ -14,11 +14,11 @@ This example goes through adding the LovelyDashUXL overlay available from https:
 </a>
 </p>
 
-4. Select `Dashboard` then `Dashboard Properties'.
+4. Select `Dashboard` then `Dashboard Properties`.
 5. Make a note of the Height and Width.
 
 <p align="center">
 <a href="https://raw.githubusercontent.com/glenimp617/DesktopXR/main/images/guides-simhub2.png">
- <img src="https://raw.githubusercontent.com/glenimp617/DesktopXR/main/images/guides-simhub2.png" width="800">
+ <img src="https://raw.githubusercontent.com/glenimp617/DesktopXR/main/images/guides-simhub2.png" width="400">
 </a>
 </p>

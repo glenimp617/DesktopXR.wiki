@@ -2,7 +2,7 @@ This example goes through adding the LovelyDashUXL overlay available from https:
 
 ---
 
-## 1. Simhub - Find Height and Width
+## 1. Simhub - Find width and height
 
 1. Open the Simhub application.
 2. Select 'Dash Studio' from the left-side column.
@@ -15,7 +15,7 @@ This example goes through adding the LovelyDashUXL overlay available from https:
 </p>
 
 4. Select `Dashboard` then `Dashboard properties`.
-5. Make a note of the Height and Width.
+5. Make a note of the width and height.
 
 <p align="center">
 <a href="https://raw.githubusercontent.com/glenimp617/DesktopXR/main/images/guides-simhub2.png">
@@ -36,7 +36,7 @@ This example goes through adding the LovelyDashUXL overlay available from https:
 1. Open the DesktopXR Configurator application.
 2. Select `DesktopXR-DataBridge.ini`
 3. Tick to enable one of the web overlays.
-4. Paste in the OBS URL from above with the Height and Width
+4. Paste in the OBS URL from above with the width and height.
 
 <p align="center">
 <a href="https://raw.githubusercontent.com/glenimp617/DesktopXR/main/images/guides-simhub4.png">

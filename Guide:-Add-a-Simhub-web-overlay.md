@@ -28,3 +28,17 @@ This example goes through adding the LovelyDashUXL overlay available from https:
  <img src="https://raw.githubusercontent.com/glenimp617/DesktopXR/main/images/guides-simhub3.png" width="400">
 </a>
 </p>
+
+---
+
+## 2. DesktopXR Configurator - Enable Web Overlay
+
+1. Open the DesktopXR Configurator application.
+2. Select `DesktopXR-DataBridge.ini`
+3. Tick to enable one of the web overlays.
+
+<p align="center">
+<a href="https://raw.githubusercontent.com/glenimp617/DesktopXR/main/images/guides-simhub4.png">
+ <img src="https://raw.githubusercontent.com/glenimp617/DesktopXR/main/images/guides-simhub4.png" width="400">
+</a>
+</p>

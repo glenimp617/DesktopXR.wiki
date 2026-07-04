@@ -37,6 +37,7 @@ This example goes through adding the LovelyDashUXL overlay available from https:
 2. Select `DesktopXR-DataBridge.ini`
 3. Tick to enable one of the web overlays.
 4. Paste in the OBS URL from above with the width and height.
+5. Click `Save`.
 
 <p align="center">
 <a href="https://raw.githubusercontent.com/glenimp617/DesktopXR/main/images/guides-simhub4.png">

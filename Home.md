@@ -12,6 +12,6 @@ Welcome to the wiki. Choose a section below:
 - [[7. Support]]
 
 ## Guides
-- [[Position overlays]]
+- [[Guide: Position overlays]]
 - [[Guide: Add a Simhub web overlay]]
-- [[Create a benchmark report]]
+- [[Guide: Create a benchmark report]]

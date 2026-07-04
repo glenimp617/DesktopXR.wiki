@@ -44,3 +44,17 @@ This example goes through adding the LovelyDashUXL overlay available from https:
  <img src="https://raw.githubusercontent.com/glenimp617/DesktopXR/main/images/guides-simhub4.png" width="800">
 </a>
 </p>
+
+## 3. DesktopXR Configurator - Toggle web overlay
+
+1. Open the DesktopXR Configurator application.
+2. Select `DesktopXR.ini`.
+3. Right-Click on one of the web toggles and bind either a keyboard shortcut or button.
+4. If you wish to have the web overlay start automatically Right-Click and select `Autostart: On`.
+5. Click `Save`.
+
+<p align="center">
+<a href="https://raw.githubusercontent.com/glenimp617/DesktopXR/main/images/guides-simhub5.png">
+ <img src="https://raw.githubusercontent.com/glenimp617/DesktopXR/main/images/guides-simhub5.png" width="800">
+</a>
+</p>

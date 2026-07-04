@@ -31,7 +31,7 @@ This example goes through adding the LovelyDashUXL overlay available from https:
 
 ---
 
-## 2. DesktopXR Configurator - Enable Web Overlay
+## 2. DesktopXR Configurator - Enable web overlay
 
 1. Open the DesktopXR Configurator application.
 2. Select `DesktopXR-DataBridge.ini`

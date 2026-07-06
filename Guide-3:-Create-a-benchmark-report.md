@@ -6,7 +6,7 @@
 
 <p align="center">
 <a href="https://raw.githubusercontent.com/glenimp617/DesktopXR/main/images/guides-bench1.png">
- <img src="https://raw.githubusercontent.com/glenimp617/DesktopXR/main/images/guides-bench1.png" width="800">
+ <img src="https://raw.githubusercontent.com/glenimp617/DesktopXR/main/images/guides-bench1.png" width="400">
 </a>
 </p>
 

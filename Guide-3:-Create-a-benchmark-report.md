@@ -27,3 +27,13 @@ For a meaningful comparison, either remain stationary for around one minute, or 
 </p>
 
 ## 3. Viewing the report
+
+Benchmark reports are saved to `%appdata%\DesktopXR\reports`.
+
+Open the `.htm` file to view the benchmark report.
+
+<p align="center">
+<a href="https://raw.githubusercontent.com/glenimp617/DesktopXR/main/images/guides-bench3.png">
+ <img src="https://raw.githubusercontent.com/glenimp617/DesktopXR/main/images/guides-bench3.png" width="600">
+</a>
+</p>

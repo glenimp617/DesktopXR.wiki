@@ -1,8 +1,10 @@
-## 1. Configurator - Map a key to start/stop benchmarking
+## 1. DesktopXR Configurator - Toggle start/stop benchmarking
 
-1. Open the Simhub application.
-2. Select 'Dash Studio' from the left-side column.
-3. Find LovelyDashUXL and click the 'More' hambuger icon. Select `Copy OBS Browser...` and then `Edit Dashboard`.
+1. Open the DesktopXR Configurator application.
+2. Select `DesktopXR.ini`.
+3. Assign a toggle key by Right-clicking the button within the Benchmarking section.
+4. If you wish to compare FocusCore performance select the `FFR A/B Comparison`
+5. Click `Save`.
 
 <p align="center">
 <a href="https://raw.githubusercontent.com/glenimp617/DesktopXR/main/images/guides-bench1.png">

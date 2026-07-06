@@ -26,6 +26,6 @@
 
 ## 3. Recentering
 
-1.  Ensure the `Recenter VR` is mapped to the same button you normal use for VR recentering.
+1.  Ensure the `Recenter VR` key is mapped to the same button you normally use for VR recentering.
 
 The next time you enter a fresh VR session, simply press the `Recenter VR` key to snap the overlays back into the correct position.

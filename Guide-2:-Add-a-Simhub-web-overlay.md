@@ -29,8 +29,6 @@ This example goes through adding the LovelyDashUXL overlay available from https:
 </a>
 </p>
 
----
-
 ## 2. DesktopXR Configurator - Enable web overlay
 
 1. Open the DesktopXR Configurator application.

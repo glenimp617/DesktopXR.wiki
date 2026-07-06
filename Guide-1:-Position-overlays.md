@@ -2,7 +2,7 @@
 
 1. Open the DesktopXR Configurator application.
 2. Select `DesktopXR.ini`.
-3. Assign a toggle key for both `Select Overlay` and `Recenter VR`.
+3. Assign a key for both `Select Overlay` and `Recenter VR`.
 5. Click `Save`.
 
 <p align="center">

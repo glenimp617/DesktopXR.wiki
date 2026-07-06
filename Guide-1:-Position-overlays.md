@@ -20,6 +20,6 @@
 
 <p align="center">
 <a href="https://raw.githubusercontent.com/glenimp617/DesktopXR/main/images/guides-pos2.png">
- <img src="https://raw.githubusercontent.com/glenimp617/DesktopXR/main/images/guides-pos2.png" width="600">
+ <img src="https://raw.githubusercontent.com/glenimp617/DesktopXR/main/images/guides-pos2.png" width="800">
 </a>
 </p>

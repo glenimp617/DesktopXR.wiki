@@ -23,3 +23,9 @@
  <img src="https://raw.githubusercontent.com/glenimp617/DesktopXR/main/images/guides-pos2.png" width="800">
 </a>
 </p>
+
+## 3. Recentering
+
+1.  Ensure the `Recenter VR` is mapped to the same button you normal use for VR recentering.
+
+The next time you enter a fresh VR session, simply press the `Recenter VR` key to snap the overlays back into the correct position.

@@ -10,10 +10,12 @@ Welcome to the wiki. Choose a section below:
 - [[5. Q&A]]
 - [[6. Support]]
 
+## FocusCore
+- [[FC 1: FocusCore]]
+- [[FC 2: Automobilista 2]]
+- [[FC 3: DCS QuadViews]]
+
 ## Guides
 - [[Guide 1: Positioning overlays]]
 - [[Guide 2: Add a Simhub web overlay]]
 - [[Guide 3: Create a benchmark report]]
-
-## FocusCore
-- [[FC 1: FocusCore]]

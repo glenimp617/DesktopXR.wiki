@@ -12,8 +12,9 @@ Welcome to the wiki. Choose a section below:
 
 ## FocusCore
 - [[FC 1: FocusCore]]
-- [[FC 2: Automobilista 2]]
-- [[FC 3: DCS QuadViews]]
+- [[FC 2: Assetto Corsa Evo v0.8]]
+- [[FC 3: Automobilista 2]]
+- [[FC 4: DCS QuadViews]]
 
 ## Guides
 - [[Guide 1: Positioning overlays]]

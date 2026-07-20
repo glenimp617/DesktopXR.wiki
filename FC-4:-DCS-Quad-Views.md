@@ -1,4 +1,4 @@
-1. Open VR tab from DCS Settings.
+1. Open VR tab from DCS settings.
 2. Enable `Use Quad View`.
 3. Do NOT enable `Track the eyes position`.
 4. Click `OK`.

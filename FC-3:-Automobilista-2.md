@@ -37,13 +37,13 @@ No specific in-game settings are required. Automobilista 2 works with FocusCore 
 | Setting | Value |
 |---|---|
 | **Headset** | Pimax Crystal Light |
-| **Resolution** | 100% |
+| **Resolution** | 120% |
 | **FOV Crop** | No |
 | **Anti-Aliasing** | MSAA 2x |
-| **Graphics** | Ultra |
+| **Graphics** | High |
 | **Post-Processing** | All |
 | **Track** | Donington National |
-| **Weather** | Cloudy |
-| **Cars** | 37 |
+| **Weather** | Light Cloud |
+| **Cars** | 20 |
 
 <br clear="all">

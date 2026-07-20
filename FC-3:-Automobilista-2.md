@@ -26,6 +26,7 @@ No specific in-game settings are required. Automobilista 2 works with FocusCore 
 
 ## Performance and Benchmarking
 
+| Headset | Pimax Crystal Light |
 | --- | --- | 
 | Headset | Pimax Crystal Light |
 | Resolution | 100% |

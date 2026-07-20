@@ -31,17 +31,13 @@ When a supported game profile is available, DesktopXR applies it automatically. 
 | iRacing |
 | Microsoft Flight Simulator 2024 |
 
-**DirectX 11**
-| Game |
+**FocusCore Profiled Games**
 | --- |
-| Automobilista 2 |
-| DCS |
-| Le Mans Ultimate |
-
-**DirectX 12**
-| Game |
-| --- |
-| Microsoft Flight Simulator 2020 |
+| Assetto Corsa Evo v0.8 DX12 |
+| Automobilista 2 DX11 |
+| DCS DX11 |
+| Le Mans Ultimate DX11 |
+| MSFS 2020 DX12 |
 
 # How can I request a new profile?
 

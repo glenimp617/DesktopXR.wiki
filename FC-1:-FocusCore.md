@@ -56,7 +56,7 @@ Because of these differences, it is not practical to create dedicated profiles f
 
 Eye tracking was developed and tested on a Meta Quest Pro using Virtual Desktop VDXR. Compatibility with other headsets and runtimes should be possible where `XR_EXT_eye_gaze_interaction` is supported, but has not yet been verified.
 
-| Headset | Working |
+| Headset | Tested |
 | --- | --- |
 | Bigscreen Beyond 2e | - |
 | Meta Quest Pro | Yes |

@@ -26,6 +26,8 @@ No specific in-game settings are required. Automobilista 2 works with FocusCore 
 
 ## Performance and Benchmarking
 
+Benchmark results vary depending on the track, car type, weather conditions, number of cars, FOV cropping, render resolution, and MSAA mode.
+
 <a href="https://raw.githubusercontent.com/glenimp617/DesktopXR/main/images/bench-ams2-msaa2.png">
   <img
     src="https://raw.githubusercontent.com/glenimp617/DesktopXR/main/images/bench-ams2-msaa2.png"

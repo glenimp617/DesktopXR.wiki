@@ -1,0 +1,13 @@
+1. Open DCS Settings.
+2. Enable `Use Quad Views`.
+3. Do NOT enable `Track the eyes position`.
+4. Click `OK`.
+5. Restart VR session.
+
+DesktopXR will handle eye tracking.
+
+<p align="center">
+<a href="https://raw.githubusercontent.com/glenimp617/DesktopXR/main/images/fc-dcs1.png">
+ <img src="https://raw.githubusercontent.com/glenimp617/DesktopXR/main/images/fc-dcs1.png" width="400">
+</a>
+</p>

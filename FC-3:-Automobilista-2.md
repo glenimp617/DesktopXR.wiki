@@ -73,3 +73,27 @@ No specific in-game settings are required. Automobilista 2 works with FocusCore 
     </td>
   </tr>
 </table>
+
+
+
+<a href="https://raw.githubusercontent.com/glenimp617/DesktopXR/main/images/bench-ams2-msaa2.png">
+  <img
+    src="https://raw.githubusercontent.com/glenimp617/DesktopXR/main/images/bench-ams2-msaa2.png"
+    alt="A/B benchmark comparison"
+    width="58%"
+    align="right">
+</a>
+
+| Setting | Value |
+|---|---|
+| **Headset** | Pimax Crystal Light |
+| **Resolution** | 100% |
+| **FOV Crop** | No |
+| **Anti-Aliasing** | MSAA 2x |
+| **Graphics** | Ultra |
+| **Post-Processing** | All |
+| **Track** | Donington National |
+| **Cars** | 37 |
+| **Weather** | Cloudy |
+
+<br clear="all">

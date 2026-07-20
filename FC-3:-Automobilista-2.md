@@ -1,4 +1,4 @@
-
+No specific in-game settings are required. Automobilista 2 works with FocusCore across all graphics modes, including MSAA 2x, 4x, 8x, and no MSAA. FocusCore automatically identifies shaders that are incompatible with Variable Rate Shading (VRS) and excludes them from VRS processing.
 
 <table>
   <tr>

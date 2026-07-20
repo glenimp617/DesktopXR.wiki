@@ -1,3 +1,5 @@
+Quad Views must be enabled prior to using FocusCore. DCS works with FocusCore across all graphics modes, including MSAA 2x, 4x and no MSAA.
+
 1. Open VR tab from DCS settings.
 2. Enable `Use Quad View`.
 3. Do NOT enable `Track the eyes position`.

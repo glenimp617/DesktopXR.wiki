@@ -1,3 +1,5 @@
+In-game foveated rendering must be disabled prior to using FocusCore. Assetto Corsa Evo works with FocusCore across all graphics modes, including MSAA 2x, 4x, 8x and no MSAA.
+
 1. Open VR tab from ACE settings.
 2. Turn off `Foveated Rendering`.
 2. Turn off `Eye-Tracked Foveated Rendering`.

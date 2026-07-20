@@ -1,5 +1,5 @@
 1. Open DCS Settings.
-2. Enable `Use Quad Views`.
+2. Enable `Use Quad View`.
 3. Do NOT enable `Track the eyes position`.
 4. Click `OK`.
 5. Restart VR session.

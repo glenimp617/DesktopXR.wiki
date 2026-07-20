@@ -39,7 +39,7 @@ Benchmark results vary depending on the track, car type, weather conditions, num
 | Setting | Value |
 |---|---|
 | **Headset** | Pimax Crystal Light |
-| **Resolution** | 120% |
+| **Resolution** | 100% |
 | **FOV Crop** | No |
 | **Anti-Aliasing** | MSAA 2x |
 | **Graphics** | High |

@@ -18,9 +18,12 @@ DesktopXR’s foveated rendering uses Variable Rate Shading (VRS), a technology 
 
 DesktopXR requires a game-specific profile in order to apply foveated rendering correctly.
 
-This is because every game renders differently, and a generic profile cannot reliably support all titles. Without a specific profile, foveated rendering may be applied incorrectly, including to menus, loading screens, HUD elements, or only one eye.
+This is because every game renders differently, and a generic profile cannot reliably support every title. Without a game-specific profile, foveated rendering may be applied incorrectly, for example, to menus, loading screens, HUD elements, or only one eye.
 
-When a supported game profile is available, DesktopXR will use it automatically. If no suitable profile is available, or if DesktopXR detects that the game is not suitable, foveated rendering will not be applied.
+Some games also use shaders that are not compatible with Variable Rate Shading (VRS), which can cause affected elements to flicker, become semi-transparent, or disappear entirely. DesktopXR identifies these shaders and automatically excludes them from VRS.
+
+When a supported game profile is available, DesktopXR applies it automatically. If no suitable profile is available, or DesktopXR determines that the game is unsuitable, foveated rendering will not be enabled.
+
 
 **Games with native support**
 | --- |

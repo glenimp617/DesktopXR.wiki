@@ -33,3 +33,6 @@ No specific in-game settings are required. Automobilista 2 works with FocusCore 
 | Anti-Aliasing | MSAA 2x |
 | Graphics | Ultra |
 | Post-Processing | All |
+| Track | Donington National |
+| Cars | 37 |
+| Weather | Cloudy |

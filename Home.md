@@ -15,6 +15,8 @@ Welcome to the wiki. Choose a section below:
 - [[FC 2: Assetto Corsa Evo v0.8]]
 - [[FC 3: Automobilista 2]]
 - [[FC 4: DCS Quad Views]]
+- [[FC 5: Le Mans Ultimate]]
+- [[FC 6: MSFS 2020]]
 
 ## Guides
 - [[Guide 1: Positioning overlays]]

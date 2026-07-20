@@ -11,3 +11,7 @@ DesktopXR will handle eye tracking.
  <img src="https://raw.githubusercontent.com/glenimp617/DesktopXR/main/images/fc-dcs1.png" width="400">
 </a>
 </p>
+
+## Performance and Benchmarking
+
+A/B benchmarking mode is disabled when using Quad Views. Perform two separate benchmarks, one with Quad Views enabled and one without for comparison.

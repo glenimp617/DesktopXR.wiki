@@ -27,9 +27,10 @@ When a supported game profile is available, DesktopXR applies it automatically. 
 
 **Games with native support**
 | --- |
-| Assetto Corsa Evo v0.8 |
-| iRacing |
-| Microsoft Flight Simulator 2024 |
+| Assetto Corsa Evo v0.8 DX12 (no PSVR2 support) |
+| DCS DX11 (Varjo Quad Views only) |
+| iRacing DX11 |
+| Microsoft Flight Simulator 2024 DX12 |
 
 **FocusCore Profiled Games**
 | --- |

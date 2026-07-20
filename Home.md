@@ -14,7 +14,7 @@ Welcome to the wiki. Choose a section below:
 - [[FC 1: FocusCore]]
 - [[FC 2: Assetto Corsa Evo v0.8]]
 - [[FC 3: Automobilista 2]]
-- [[FC 4: DCS QuadViews]]
+- [[FC 4: DCS Quad Views]]
 
 ## Guides
 - [[Guide 1: Positioning overlays]]

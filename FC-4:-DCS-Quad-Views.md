@@ -36,5 +36,5 @@ Benchmark results vary depending on the mission, weather conditions, number of a
 <tr><td><strong>Anti-Aliasing</strong></td><td>MSAA 2x</td></tr>
 <tr><td><strong>Graphics</strong></td><td>Default</td></tr>
 <tr><td><strong>Post-Processing</strong></td><td>Default</td></tr>
-<tr><td><strong>Mission</strong></td><td></td></tr>
+<tr><td><strong>Mission</strong></td><td>Mineralnye Vody</td></tr>
 </table>

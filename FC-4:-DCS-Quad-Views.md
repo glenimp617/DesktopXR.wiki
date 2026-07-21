@@ -12,6 +12,10 @@ DesktopXR will handle eye tracking.
 <a href="https://raw.githubusercontent.com/glenimp617/DesktopXR/main/images/fc-dcs1.png">
  <img src="https://raw.githubusercontent.com/glenimp617/DesktopXR/main/images/fc-dcs1.png" width="400">
 </a>
+<br>
+<a href="https://raw.githubusercontent.com/glenimp617/DesktopXR/main/images/fc-dcs2.png">
+ <img src="https://raw.githubusercontent.com/glenimp617/DesktopXR/main/images/fc-dcs2.png" width="400">
+</a>
 </p>
 
 ## Performance and Benchmarking

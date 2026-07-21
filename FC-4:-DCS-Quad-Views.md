@@ -18,7 +18,7 @@ DesktopXR will handle eye tracking.
 
 A/B benchmarking mode is disabled when using Quad Views. Perform two separate benchmarks, one with Quad Views enabled and one without for comparison.
 
-Benchmark results vary depending on the mission, weather conditions, number of aircraft in scene, graphics and post-processing settings, FOV cropping, render resolution, and MSAA mode.
+Benchmark results vary depending on the mission, weather conditions, number of aircraft in scene, graphics and post-processing settings, FOV cropping, render resolution and MSAA mode.
 
 <table width="100%">
 <tr>

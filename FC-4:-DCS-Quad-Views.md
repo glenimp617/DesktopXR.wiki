@@ -12,10 +12,6 @@ DesktopXR will handle eye tracking.
 <a href="https://raw.githubusercontent.com/glenimp617/DesktopXR/main/images/fc-dcs1.png">
  <img src="https://raw.githubusercontent.com/glenimp617/DesktopXR/main/images/fc-dcs1.png" width="400">
 </a>
-<br>
-<a href="https://raw.githubusercontent.com/glenimp617/DesktopXR/main/images/fc-dcs2.png">
- <img src="https://raw.githubusercontent.com/glenimp617/DesktopXR/main/images/fc-dcs2.png" width="400">
-</a>
 </p>
 
 ## Performance and Benchmarking
@@ -30,6 +26,8 @@ Benchmark results vary depending on the mission, weather conditions, number of a
 <th width="24%">Value</th>
 <td rowspan="10" width="58%" valign="top">
 <a href="https://raw.githubusercontent.com/glenimp617/DesktopXR/main/images/bench-dcs-msaa2-1.png"><img src="https://raw.githubusercontent.com/glenimp617/DesktopXR/main/images/bench-dcs-msaa2-1.png" alt="A/B benchmark comparison" width="100%"></a>
+<br>
+<a href="https://raw.githubusercontent.com/glenimp617/DesktopXR/main/images/bench-dcs-msaa2-2.png"><img src="https://raw.githubusercontent.com/glenimp617/DesktopXR/main/images/bench-dcs-msaa2-2.png" alt="A/B benchmark comparison" width="100%"></a>
 </td>
 </tr>
 <tr><td><strong>Headset</strong></td><td>Pimax Crystal Light</td></tr>

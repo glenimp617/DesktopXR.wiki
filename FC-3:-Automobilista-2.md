@@ -9,7 +9,7 @@ No specific in-game settings are required. Automobilista 2 works with FocusCore 
   <tr>
     <td align="center">
       <a href="https://raw.githubusercontent.com/glenimp617/DesktopXR/main/images/fc-ams1.jpg">
-        <img src="https://raw.githubusercontent.com/glenimp617/DesktopXR/main/images/fc-ams1.jpg" width="350">
+        <img src="https://raw.githubusercontent.com/glenimp617/DesktopXR/main/images/fc-ams1.jpg" width="400">
       </a>
       <br>
       <em>Regular VRS</em>
@@ -32,7 +32,7 @@ Benchmark results vary depending on the track, car type, weather conditions, num
   <img
     src="https://raw.githubusercontent.com/glenimp617/DesktopXR/main/images/bench-ams2-msaa2.png"
     alt="A/B benchmark comparison"
-    width="58%"
+    width="50%"
     align="right">
 </a>
 

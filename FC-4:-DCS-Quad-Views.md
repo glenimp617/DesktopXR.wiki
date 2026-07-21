@@ -17,3 +17,22 @@ DesktopXR will handle eye tracking.
 ## Performance and Benchmarking
 
 A/B benchmarking mode is disabled when using Quad Views. Perform two separate benchmarks, one with Quad Views enabled and one without for comparison.
+
+Benchmark results vary depending on the mission, weather conditions, number of aircraft in scene, graphics and post-processing settings, FOV cropping, render resolution, and MSAA mode.
+
+<table width="100%">
+<tr>
+<th width="18%">Setting</th>
+<th width="24%">Value</th>
+<td rowspan="10" width="58%" valign="top">
+<a href="https://raw.githubusercontent.com/glenimp617/DesktopXR/main/images/bench-dcs-msaa2-1.png"><img src="https://raw.githubusercontent.com/glenimp617/DesktopXR/main/images/bench-dcs-msaa2-1.png" alt="A/B benchmark comparison" width="100%"></a>
+</td>
+</tr>
+<tr><td><strong>Headset</strong></td><td>Pimax Crystal Light</td></tr>
+<tr><td><strong>Resolution</strong></td><td>100%</td></tr>
+<tr><td><strong>FOV Crop</strong></td><td>No</td></tr>
+<tr><td><strong>Anti-Aliasing</strong></td><td>MSAA 2x</td></tr>
+<tr><td><strong>Graphics</strong></td><td>Default</td></tr>
+<tr><td><strong>Post-Processing</strong></td><td>Default</td></tr>
+<tr><td><strong>Mission</strong></td><td></td></tr>
+</table>

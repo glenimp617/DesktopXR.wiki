@@ -51,54 +51,64 @@ Benchmark results vary depending on the track, car type, weather conditions, num
 <br clear="all">
 
 
-<table>
-  <thead>
+<table style="width:100%; table-layout:fixed;">
+  <tbody>
     <tr>
-      <th>Setting</th>
-      <th>Value</th>
-      <th rowspan="10" style="width:58%; border:none; vertical-align:top; padding:0 0 0 12px;">
+      <th style="width:14%;">Setting</th>
+      <th style="width:24%;">Value</th>
+
+      <td
+        rowspan="10"
+        style="width:62%; vertical-align:top; padding:8px 0 0 16px; border:0;">
         <a href="https://raw.githubusercontent.com/glenimp617/DesktopXR/main/images/bench-ams2-msaa2.png">
           <img
             src="https://raw.githubusercontent.com/glenimp617/DesktopXR/main/images/bench-ams2-msaa2.png"
             alt="A/B benchmark comparison"
-            style="display:block; width:100%; height:auto;">
+            style="display:block; width:100%; height:auto; border:0;">
         </a>
-      </th>
+      </td>
     </tr>
-  </thead>
-  <tbody>
+
     <tr>
       <td><strong>Headset</strong></td>
       <td>Pimax Crystal Light</td>
     </tr>
+
     <tr>
       <td><strong>Resolution</strong></td>
       <td>100%</td>
     </tr>
+
     <tr>
       <td><strong>FOV Crop</strong></td>
       <td>No</td>
     </tr>
+
     <tr>
       <td><strong>Anti-Aliasing</strong></td>
       <td>MSAA 2x</td>
     </tr>
+
     <tr>
       <td><strong>Graphics</strong></td>
       <td>High</td>
     </tr>
+
     <tr>
       <td><strong>Post-Processing</strong></td>
       <td>All</td>
     </tr>
+
     <tr>
       <td><strong>Track</strong></td>
       <td>Donington National</td>
     </tr>
+
     <tr>
       <td><strong>Weather</strong></td>
       <td>Light Cloud</td>
     </tr>
+
     <tr>
       <td><strong>Cars</strong></td>
       <td>20</td>

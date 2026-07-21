@@ -33,7 +33,7 @@ Benchmark results vary depending on the track, car type, weather conditions, num
     src="https://raw.githubusercontent.com/glenimp617/DesktopXR/main/images/bench-ams2-msaa2.png"
     alt="A/B benchmark comparison"
     width="58%"
-    align="center">
+    align="right">
 </a>
 
 | Setting | Value |

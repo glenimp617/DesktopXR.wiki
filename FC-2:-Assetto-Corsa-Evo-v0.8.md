@@ -15,3 +15,5 @@ DesktopXR will handle both foveated rendering and eye tracking.
 </p>
 
 ## Performance and Benchmarking
+
+Benchmark results vary depending on the track, car type, weather conditions, number of cars, graphics and post-processing settings, FOV cropping, render resolution and MSAA mode.

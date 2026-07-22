@@ -31,7 +31,7 @@ Benchmark results vary depending on the track, car type, weather conditions, num
 <tr><td><strong>FOV Crop</strong></td><td>No</td></tr>
 <tr><td><strong>Anti-Aliasing</strong></td><td>MSAA 2x</td></tr>
 <tr><td><strong>Graphics</strong></td><td>High</td></tr>
-<tr><td><strong>Post-Processing</strong></td><td>All</td></tr>
+<tr><td><strong>Post-Processing</strong></td><td>High</td></tr>
 <tr><td><strong>Track</strong></td><td>Donington National</td></tr>
 <tr><td><strong>Weather</strong></td><td>Light Cloud</td></tr>
 <tr><td><strong>Cars</strong></td><td>20</td></tr>

@@ -44,5 +44,4 @@ Benchmark results vary depending on the track, car type, weather conditions, num
 <tr><td><strong>Post-Processing</strong></td><td>All</td></tr>
 <tr><td><strong>Track</strong></td><td>Donington National</td></tr>
 <tr><td><strong>Weather</strong></td><td>Light Cloud</td></tr>
-<tr><td><strong>Cars</strong></td><td>20</td></tr>
 </table>

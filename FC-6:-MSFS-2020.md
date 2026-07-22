@@ -2,7 +2,7 @@ No specific in-game settings are required. MSFS 2020 works with FocusCore across
 
 ## Performance and Benchmarking
 
-Benchmark results vary depending on location, weather conditions, graphics and post-processing settings, FOV cropping, render resolution and MSAA mode.
+Benchmark results vary depending on location, weather conditions, graphics and post-processing settings, FOV cropping and render resolution.
 
 <table width="100%">
 <tr>

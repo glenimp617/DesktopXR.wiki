@@ -2,7 +2,7 @@ Quad Views must be enabled prior to using FocusCore. DCS works with FocusCore ac
 
 1. Open VR tab from DCS settings.
 2. Enable `Use Quad View`.
-3. Do NOT enable `Track the eyes position`.
+3. Do <b>NOT</b> enable `Track the eyes position`.
 4. Click `OK`.
 5. Restart VR session.
 

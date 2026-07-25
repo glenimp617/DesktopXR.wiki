@@ -1,5 +1,3 @@
-<b>Note: A/B mode does not work with fc_vc_enabled=1/2</b>
-
 ## 1. DesktopXR Configurator - Toggle start/stop benchmarking
 
 1. Open the DesktopXR Configurator application.
@@ -7,6 +5,8 @@
 3. Assign a toggle key by Right-clicking the button within the Benchmarking section.
 4. If you wish to compare FocusCore performance select the `FFR A/B Comparison`
 5. Click `Save`.
+
+<b>Note: A/B mode does not work with fc_vc_enabled=1/2</b>
 
 <p align="center">
 <a href="https://raw.githubusercontent.com/glenimp617/DesktopXR/main/images/guides-bench1.png">

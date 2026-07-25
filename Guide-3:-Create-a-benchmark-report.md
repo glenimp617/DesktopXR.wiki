@@ -1,4 +1,4 @@
-<b>Note: A/B mode does not work with fc_vc_enabled=1/2</b>
+<font color=#ff0000><b>Note: A/B mode does not work with fc_vc_enabled=1/2</b></color>
 
 ## 1. DesktopXR Configurator - Toggle start/stop benchmarking
 

@@ -1,3 +1,5 @@
+## Note: A/B mode does not work with fc_vc_enabled=1/2
+
 ## 1. DesktopXR Configurator - Toggle start/stop benchmarking
 
 1. Open the DesktopXR Configurator application.

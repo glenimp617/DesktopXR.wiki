@@ -1,4 +1,11 @@
-No specific in-game settings are required. MSFS 2024 works with FocusCore across all graphics modes.
+In-game foveated rendering must be disabled prior to using FocusCore. MSFS 2024 works with FocusCore across all graphics modes.
+
+1. Open VR tab from graphics settings.
+2. Turn <b>OFF</b> `Foveated Rendering`.
+3. Click `Apply`.
+4. Restart VR session.
+
+DesktopXR will handle both foveated rendering and eye tracking.
 
 ## Performance and Benchmarking
 

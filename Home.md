@@ -17,6 +17,7 @@ Welcome to the wiki. Choose a section below:
 - [[FC 4: DCS Quad Views]]
 - [[FC 5: Le Mans Ultimate]]
 - [[FC 6: MSFS 2020]]
+- [[FC 7: MSFS 2024]]
 
 ## Guides
 - [[Guide 1: Positioning overlays]]

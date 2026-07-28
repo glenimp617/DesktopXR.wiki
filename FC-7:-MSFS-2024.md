@@ -9,7 +9,7 @@ DesktopXR will handle both foveated rendering and eye tracking.
 
 ## Compatible VRS Shading Rates
 
-This game is compatible with the following shading rates:
+This game supports the following shading rates:
 
 ```ini
 1x1 - Original / Native (1 shading operation per 1 pixel). Maximum visual quality, no performance gain.
@@ -18,7 +18,7 @@ This game is compatible with the following shading rates:
 4x4 - 1 shading operation shared across a 4x4 block of 16 pixels. Maximum performance gain, lowest visual quality (typically only used in extreme periphery or heavy motion blur).
 ```
 
-The following rates are not fully compatible across all graphics modes
+The following shading rates are not fully supported across all graphics modes:
 
 ```ini
 1x2 - 1 shading operation shared across 2 vertical pixels (reduces vertical detail, keeps horizontal sharp).

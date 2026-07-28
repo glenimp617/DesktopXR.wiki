@@ -18,14 +18,14 @@ DesktopXR will handle eye tracking.
 
 
 fc_outer
-| -- | -- |
+|---|---|
 | 1x1 | 100% |
-1x2 | 70.7%
-2x1 | 70.7%
-2x2 | 50%
-2x4 | 35.4%
-4x2 | 35.4%
-4x4 | 25%
+| 1x2 | 70.7% |
+| 2x1 | 70.7% |
+| 2x2 | 50% |
+| 2x4 | 35.4% |
+| 4x2 | 35.4% |
+| 4x4 | 25% |
 
 ## Performance and Benchmarking
 

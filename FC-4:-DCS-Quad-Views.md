@@ -14,6 +14,19 @@ DesktopXR will handle eye tracking.
 </a>
 </p>
 
+## Quad Views Render Scaling
+
+
+fc_outer
+| -- | -- |
+| 1x1 | 100% |
+1x2 | 70.7%
+2x1 | 70.7%
+2x2 | 50%
+2x4 | 35.4%
+4x2 | 35.4%
+4x4 | 25%
+
 ## Performance and Benchmarking
 
 A/B benchmarking mode is disabled when using Quad Views. Perform two separate benchmarks, one with Quad Views enabled and one without for comparison.

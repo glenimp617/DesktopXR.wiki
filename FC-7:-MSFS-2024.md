@@ -18,7 +18,7 @@ This game is compatible with the following shading rates:
 4x4 - 1 shading operation shared across a 4x4 block of 16 pixels. Maximum performance gain, lowest visual quality (typically only used in extreme periphery or heavy motion blur).
 ```
 
-The following can cause the horizon to show black lines:
+The following rates are not fully compatible across all graphics modes
 
 ```ini
 1x2 - 1 shading operation shared across 2 vertical pixels (reduces vertical detail, keeps horizontal sharp).

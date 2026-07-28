@@ -18,6 +18,7 @@ DesktopXR will handle eye tracking.
 
 
 fc_outer
+| Rate | Resolution |
 |---|---|
 | 1x1 | 100% |
 | 1x2 | 70.7% |

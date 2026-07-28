@@ -16,10 +16,12 @@ DesktopXR will handle eye tracking.
 
 ## Quad Views Render Scaling
 
+```ini
 [FocusCore]
 fc_enabled=1
 fc_inner_radius=80
 fc_outer=2x2
+```
 
 fc_outer
 | Rate | Resolution |

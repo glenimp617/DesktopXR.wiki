@@ -59,7 +59,7 @@ Eye tracking was developed and tested on a Meta Quest Pro using Virtual Desktop 
 
 | Headset | Verified |
 | --- | --- |
-| Bigscreen Beyond 2e | - |
+| Bigscreen Beyond 2e | Yes |
 | Meta Quest Pro | Yes |
 | Pimax Crystal OG | - |
 | Pimax Crystal Super QLED | Yes |

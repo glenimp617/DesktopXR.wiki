@@ -27,7 +27,7 @@ When a supported game profile is available, DesktopXR applies it automatically. 
 
 **Games with native support**
 | --- |
-| Assetto Corsa Evo v0.8 DX12 |
+| Assetto Corsa Evo v0.8.1 DX12 |
 | DCS DX11 (Varjo Quad Views only) |
 | iRacing DX11 |
 | Microsoft Flight Simulator 2024 DX12 |
@@ -37,7 +37,7 @@ When a supported game profile is available, DesktopXR applies it automatically. 
 | Assetto Corsa Evo v0.8 DX12 |
 | Automobilista 2 DX11 |
 | DCS DX11 (FocusCore Quad Views only) |
-| Le Mans Ultimate DX11 |
+| Le Mans Ultimate v1.4 DX11 |
 | Microsoft Flight Simulator 2020 DX12 |
 | Microsoft Flight Simulator 2024 DX12 |
 

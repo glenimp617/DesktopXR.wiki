@@ -3,7 +3,7 @@ No specific in-game settings are required. Automobilista 2 works with FocusCore 
 <table>
   <tr>
     <td colspan="2" align="center">
-      <strong>FocusCoreAI</strong>
+      <strong>FocusCore</strong>
     </td>
   </tr>
   <tr>
@@ -19,7 +19,7 @@ No specific in-game settings are required. Automobilista 2 works with FocusCore 
         <img src="https://raw.githubusercontent.com/glenimp617/DesktopXR/main/images/fc-ams2.jpg" width="400">
       </a>
       <br>
-      <em>FocusCoreAI VRS</em>
+      <em>FocusCore VRS</em>
     </td>
   </tr>
 </table>

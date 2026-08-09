@@ -1,5 +1,24 @@
 No specific in-game settings are required. MSFS 2020 works with FocusCore across all graphics modes.
 
+## Compatible VRS Shading Rates
+
+This game supports the following shading rates:
+
+```ini
+1x1 - Original / Native (1 shading operation per 1 pixel). Maximum visual quality, no performance gain.
+2x1 - 1 shading operation shared across 2 horizontal pixels (reduces horizontal detail, keeps vertical sharp).
+2x4 - 1 shading operation shared across 8 pixels (2 pixels wide by 4 pixels high).
+4x4 - 1 shading operation shared across a 4x4 block of 16 pixels. Maximum performance gain, lowest visual quality (typically only used in extreme periphery or heavy motion blur).
+```
+
+The following shading rates are not fully supported across all graphics modes and may cause black lines to appear on the horizon:
+
+```ini
+1x2 - 1 shading operation shared across 2 vertical pixels (reduces vertical detail, keeps horizontal sharp).
+2x2 - 1 shading operation shared across a 2x2 block of 4 pixels (halves resolution in both directions, significant performance boost).
+4x2 - 1 shading operation shared across 8 pixels (4 pixels wide by 2 pixels high).
+```
+
 ## Performance and Benchmarking
 
 Benchmark results vary depending on location, weather conditions, graphics and post-processing settings, FOV cropping and render resolution.

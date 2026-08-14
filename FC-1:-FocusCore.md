@@ -37,8 +37,6 @@ When a supported game profile is available, DesktopXR applies it automatically. 
 
 # How can I request a new profile?
 
-Request a game profile here https://forms.gle/7qGT6UJumPBb6Arb7
-
 Creating a profile for a specific game can be time-consuming because every game presents its VR rendering pipeline differently. A profile needs to identify which render targets are safe to use for foveated rendering and distinguish the main in-game view from loading screens, menus, HUD elements, mirrors, overlays, and final compositor or presentation targets.
 
 This can also change depending on graphics settings. For example, enabling or disabling MSAA may alter the render target layout, sample count, resolve path, or the way the left and right eye views are stored. Some games combine both eyes into a single shared texture, while others keep the left and right eye views in separate textures or texture arrays.

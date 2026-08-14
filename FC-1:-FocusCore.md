@@ -4,12 +4,6 @@ Foveated rendering is a technique that improves GPU performance by rendering dif
 
 In DesktopXR, these regions are fully configurable, including both their size and texture quality. DesktopXR’s foveated rendering currently supports NVIDIA graphics cards only.
 
-# How does it work in DesktopXR?
-
-<p align="center">
-<img width="1000" height="563" alt="FocusCore-1000" src="https://github.com/user-attachments/assets/3201f8ec-466a-4e32-80c2-69e5ac99e8b1" />
-</p>
-
 # Performance
 
 DesktopXR’s foveated rendering uses Variable Rate Shading (VRS), a technology that improves performance in games that are primarily shader-bound. Depending on the game, you can typically expect performance gains of around 5–15%.

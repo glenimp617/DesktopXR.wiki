@@ -6,7 +6,7 @@ In DesktopXR, these regions are fully configurable, including both their size an
 
 # Performance
 
-DesktopXR’s foveated rendering uses Variable Rate Shading (VRS), a technology that improves performance in games that are primarily shader-bound. Depending on the game, you can typically expect performance gains of around 5–15%.
+DesktopXR’s foveated rendering uses Variable Rate Shading (VRS), a technology that improves performance in games that are primarily shader-bound. Depending on the game, you can typically expect performance gains of around 10–25%.
 
 # Which games are supported?
 

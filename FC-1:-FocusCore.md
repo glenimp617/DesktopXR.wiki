@@ -49,6 +49,8 @@ Because of these differences, it is not practical to create dedicated profiles f
 
 Eye tracking was developed and tested on a Meta Quest Pro using Virtual Desktop VDXR. The app also supports the PlayStation VR2 when used with PSVR2Toolkit through its dedicated IPC eye-tracking path. Compatibility with other headsets and runtimes may be possible where `XR_EXT_eye_gaze_interaction` is supported, but has not yet been verified.
 
+Steam Frame owners - Open SteamVR Settings, then head to 'Steam Link' and toggle on 'Share eye tracking data to other apps on this PC'.
+
 | Headset | Verified |
 | --- | --- |
 | Bigscreen Beyond 2e | Yes |

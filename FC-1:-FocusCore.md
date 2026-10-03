@@ -59,5 +59,5 @@ Eye tracking was developed and tested on a Meta Quest Pro using Virtual Desktop 
 | Pimax Dream Air | Yes |
 | Pimax Dream Air SE | - |
 | PSVR2 | Yes |
-| Steam Frame | - |
+| Steam Frame | Yes |
 | Varjo Aero | - |

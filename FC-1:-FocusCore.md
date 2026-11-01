@@ -47,7 +47,7 @@ Because of these differences, it is not practical to create dedicated profiles f
 
 # Does eye tracking work in all headsets?
 
-Eye tracking was developed and tested on a Meta Quest Pro using Virtual Desktop VDXR. The app also supports the PlayStation VR2 when used with PSVR2Toolkit through its dedicated IPC eye-tracking path. Compatibility with other headsets and runtimes may be possible where `XR_EXT_eye_gaze_interaction` is supported, but has not yet been verified.
+Eye tracking is supported on all headsets that support `XR_EXT_eye_gaze_interaction`.
 
 Steam Frame owners - Open SteamVR Settings, then head to 'Steam Link' and toggle on 'Share eye tracking data to other apps on this PC'.
 
@@ -55,11 +55,11 @@ Steam Frame owners - Open SteamVR Settings, then head to 'Steam Link' and toggle
 | --- | --- |
 | Bigscreen Beyond 2e | Yes |
 | Meta Quest Pro | Yes |
-| Pimax Crystal OG | - |
+| Pimax Crystal OG | Yes |
 | Pimax Crystal Super QLED | Yes |
 | Pimax Crystal Super OLED | Yes |
 | Pimax Dream Air | Yes |
-| Pimax Dream Air SE | - |
+| Pimax Dream Air SE | Yes |
 | PSVR2 | Yes |
 | Steam Frame | Yes |
 | Varjo Aero | - |

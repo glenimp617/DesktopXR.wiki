@@ -1,4 +1,4 @@
-# DesktopXR Wiki
+# DesktopXR Wiki v1.10.0
 
 Welcome to the wiki. Choose a section below:
 

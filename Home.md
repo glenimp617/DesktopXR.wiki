@@ -1,4 +1,4 @@
-# DesktopXR Wiki - NOW BEING UPDATED FOR V1.9.0!
+# DesktopXR Wiki
 
 Welcome to the wiki. Choose a section below:
 

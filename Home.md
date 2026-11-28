@@ -11,7 +11,7 @@ Welcome to the wiki. Choose a section below:
 - [[6. Support]]
 
 ## FocusCore
-- [[FC 1: FocusCore]]
+- [[FC 1: FocusCore Gen2]]
 - [[FC 2: Assetto Corsa Evo v0.8.1]]
 - [[FC 3: Automobilista 2]]
 - [[FC 4: DCS Quad Views]]

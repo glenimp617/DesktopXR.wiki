@@ -18,20 +18,4 @@ DesktopXR will handle both foveated rendering and eye tracking.
 
 Benchmark results vary depending on the track, car type, weather conditions, number of cars, graphics and post-processing settings, FOV cropping, render resolution and MSAA mode.
 
-<table width="100%">
-<tr>
-<th width="18%">Setting</th>
-<th width="24%">Value</th>
-<td rowspan="10" width="58%" valign="top">
-<a href="https://raw.githubusercontent.com/glenimp617/DesktopXR/main/images/bench-ace-msaa2.png"><img src="https://raw.githubusercontent.com/glenimp617/DesktopXR/main/images/bench-ace-msaa2.png" alt="A/B benchmark comparison" width="100%"></a>
-</td>
-</tr>
-<tr><td><strong>Headset</strong></td><td>Pimax Crystal Light</td></tr>
-<tr><td><strong>Resolution</strong></td><td>100%</td></tr>
-<tr><td><strong>FOV Crop</strong></td><td>No</td></tr>
-<tr><td><strong>Anti-Aliasing</strong></td><td>MSAA 2x</td></tr>
-<tr><td><strong>Graphics</strong></td><td>High</td></tr>
-<tr><td><strong>Post-Processing</strong></td><td>High</td></tr>
-<tr><td><strong>Track</strong></td><td>Mount Panorama GP</td></tr>
-<tr><td><strong>Weather</strong></td><td>Clear</td></tr>
-</table>
+<a href="https://glenimp617.github.io/DesktopXR/benchmarks/AssettoCorsaEVO-v190.htm">Assetto Corsa EVO – Performance Benchmark</a>

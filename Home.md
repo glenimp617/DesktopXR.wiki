@@ -7,7 +7,6 @@ Welcome to the wiki. Choose a section below:
 - [[2. DataBridge Documentation]]
 - [[3. Configurator Documentation]]
 - [[4. Companion App Documentation]]
-- [[5. Support]]
 
 ## FocusCore
 - [[FC 1: FocusCore Gen2]]

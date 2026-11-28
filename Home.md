@@ -8,7 +8,7 @@ Welcome to the wiki. Choose a section below:
 - [[3. Configurator Documentation]]
 - [[4. Companion App Documentation]]
 
-## FocusCore
+## FocusCore Gen2
 - [[FC 1: FocusCore Gen2]]
 - [[FC 2: Assetto Corsa Evo]]
 - [[FC 3: Automobilista 2]]

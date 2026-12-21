@@ -1,11 +1,11 @@
 # What is FocusCore Gen2?
 
-FocusCore Gen2 is DesktopXR's next-generation foveated rendering technology, encompassing three rendering methods designed to improve VR performance:
+FocusCore Gen2 is DesktopXR's next-generation foveated rendering technology, encompassing two rendering technologies designed to improve VR performance:
 
 - **Variable Rate Shading (VRS)**
 - **QuadBoost**
 
-Foveated rendering is a technique that improves GPU performance by rendering different areas of the image at different quality levels. In VR, this typically means maintaining a sharp central view while progressively reducing rendering quality towards the outer edges, where it is less noticeable.
+Foveated rendering is a technique that improves GPU performance by rendering different areas of the image at different quality levels. In VR, this typically means maintaining a sharp central view while reducing rendering quality towards the outer edges, where it is less noticeable.
 
 In DesktopXR, these regions are fully configurable, including both their size and rendering quality.
 
@@ -20,17 +20,18 @@ VRS supports:
 - **DirectX 11:** NVIDIA graphics cards with VRS support.
 - **DirectX 12:** All graphics card manufacturers with compatible VRS hardware.
 
-# QuadViews
+# QuadBoost
+
+QuadBoost encompasses both native QuadViews support and DesktopXR's own engine-specific profiles, enabling QuadViews in compatible games that do not natively support the technology.
 
 QuadViews uses four separate rendering views, two for each eye, allowing the central region to be rendered at a higher resolution than the surrounding peripheral region.
 
-QuadViews requires native support within the game.
+QuadBoost supports two implementations:
 
-# QuadBoost
+- **Native QuadViews:** For games with built-in QuadViews support.
+- **DesktopXR Engine Profiles:** Enables QuadViews in compatible games without native QuadViews support through dedicated engine-specific profiles.
 
-QuadBoost is DesktopXR's new foveated rendering technology, extending the capabilities of FocusCore Gen2 through dedicated per-game rendering engines.
-
-Unlike QuadViews, which requires native game support, QuadBoost requires a compatible DesktopXR per-game engine.
+Both implementations are managed through QuadBoost as part of FocusCore Gen2.
 
 # Compatibility
 
@@ -38,8 +39,8 @@ Unlike QuadViews, which requires native game support, QuadBoost requires a compa
 | :--- | :--- | :--- |
 | VRS (DirectX 11) | No native game support required | Compatible NVIDIA GPU |
 | VRS (DirectX 12) | No native game support required | Any VRS-compatible GPU |
-| QuadViews | Native game support | Game-dependent |
-| QuadBoost | DesktopXR per-game engine | Engine-dependent |
+| QuadBoost (Native QuadViews) | Native QuadViews support | Game-dependent |
+| QuadBoost (DesktopXR Engine Profiles) | Compatible DesktopXR engine profile | Engine-dependent |
 
 # Performance
 

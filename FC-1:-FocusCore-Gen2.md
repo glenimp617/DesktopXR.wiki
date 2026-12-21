@@ -3,7 +3,6 @@
 FocusCore Gen2 is DesktopXR's next-generation foveated rendering technology, encompassing three rendering methods designed to improve VR performance:
 
 - **Variable Rate Shading (VRS)**
-- **QuadViews**
 - **QuadBoost**
 
 Foveated rendering is a technique that improves GPU performance by rendering different areas of the image at different quality levels. In VR, this typically means maintaining a sharp central view while progressively reducing rendering quality towards the outer edges, where it is less noticeable.
